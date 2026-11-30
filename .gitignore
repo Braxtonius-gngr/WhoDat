@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+results/
+*.m4a
+*.mp3
+*.wav
+*.webm
+*.ogg
+*.mp4
+*.aac
+*.flac
+.env
